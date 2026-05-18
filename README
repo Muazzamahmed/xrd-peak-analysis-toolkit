@@ -1,0 +1,27 @@
+# XRD Peak Analysis Toolkit
+
+This repository contains a synthetic X-ray diffraction (XRD) dataset and a Python workflow for peak detection and visualization in crystalline materials.
+
+## Features
+- Synthetic XRD dataset
+- Peak detection using SciPy
+- XRD pattern visualization
+- Crystallographic analysis workflow
+
+## Physics Background
+X-ray diffraction (XRD) is widely used in condensed matter physics and materials science to investigate crystal structure, phase purity, and lattice properties.
+
+## Tools Used
+- Python
+- Pandas
+- Matplotlib
+- SciPy
+
+## Applications
+- Thin-film materials
+- Oxide ceramics
+- Semiconductor characterization
+- Crystallographic analysis
+
+## Author
+Muazzam Ahmed
